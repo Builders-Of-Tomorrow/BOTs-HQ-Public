@@ -11,3 +11,7 @@ export function greet(name) {
 export function add(a, b) {
   return Number(a) + Number(b);
 }
+
+export function multiply(a, b) {
+  return Number(a) * Number(b);
+}
